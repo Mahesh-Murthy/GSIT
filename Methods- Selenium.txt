@@ -1,0 +1,42 @@
+Methods of Webdriver
+
+1. get()
+2. findElement()
+3. findElements()
+4. close()
+5. quit()
+6. manage()
+7. getWindowHandel()
+8. getWindowHandels()
+9. getCurrentURL()
+10. getTitle()
+11. getPageSource()
+12. navigate()
+13. switchTo()
+14. wait()
+15. getCell()
+
+-------------------------------
+
+Methods of WebElement
+
+1. sendKeys()
+2. click()
+3. clear()
+4. isDisplayed()
+5. isEnabled()
+6. isSelected()
+7. getAttribute()
+8. getText()
+9. getTagName()
+10. getSize()
+11. getCSS()
+12. getLocation()
+13. submit()
+14. getScreenshot()
+15. isMultiple()
+16. getOptions()
+17. getFirstSelectedOption()
+18. deselectAll()
+19. getAllSelectedOptions()
+
